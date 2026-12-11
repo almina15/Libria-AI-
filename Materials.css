@@ -1,0 +1,871 @@
+
+.materials-page {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 12px 0 50px;
+  color: #393247;
+}
+
+.materials-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.materials-eyebrow {
+  display: block;
+  color: #9a83ca;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  margin-bottom: 9px;
+}
+
+.materials-heading h1,
+.materials-library-heading h2 {
+  margin: 0;
+  color: #393247;
+  font-family: Georgia, serif;
+}
+
+.materials-heading h1 {
+  font-size: clamp(30px, 4vw, 40px);
+  letter-spacing: -1px;
+}
+
+.materials-heading h1 span {
+  color: #b69ce8;
+  font-size: 25px;
+}
+
+.materials-heading > div:first-child > p {
+  color: #8c8598;
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+
+.materials-count {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  background: #f1ebfb;
+  border: 1px solid #e9def8;
+  border-radius: 18px;
+  padding: 13px 20px;
+}
+
+.materials-count-icon {
+  font-size: 25px;
+}
+
+.materials-count strong,
+.materials-count small {
+  display: block;
+}
+
+.materials-count strong {
+  font-size: 21px;
+  color: #7256a7;
+}
+
+.materials-count small {
+  color: #9285a5;
+  font-size: 11px;
+}
+
+.materials-upload-card {
+  background: #fff;
+  border: 1px solid #eee8f5;
+  border-radius: 23px;
+  padding: 25px;
+  box-shadow: 0 8px 30px rgba(83, 61, 115, 0.045);
+}
+
+.materials-upload-intro {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.materials-upload-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #f0eafb;
+  color: #896bc1;
+  font-size: 25px;
+}
+
+.materials-upload-intro h2 {
+  margin: 0 0 5px;
+  font-family: Georgia, serif;
+  font-size: 20px;
+}
+
+.materials-upload-intro p {
+  margin: 0;
+  color: #9891a2;
+  font-size: 13px;
+}
+
+.materials-dropzone {
+  min-height: 155px;
+  border: 1.5px dashed #cbb9e8;
+  border-radius: 17px;
+  background: linear-gradient(120deg, #faf7ff, #fff9fc);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.2s ease;
+  padding: 20px;
+}
+
+.materials-dropzone:hover {
+  border-color: #9878d0;
+  background: #f7f1ff;
+}
+
+.materials-dropzone.has-file {
+  border-color: #a88bd8;
+  background: #f7f2ff;
+}
+
+.materials-file-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  background: #eee6fb;
+  color: #8868bd;
+  border-radius: 14px;
+  font-size: 23px;
+  margin-bottom: 3px;
+}
+
+.materials-dropzone strong {
+  color: #5e526f;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.materials-dropzone > span {
+  color: #a29aaa;
+  font-size: 11px;
+}
+
+.materials-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 19px;
+}
+
+.materials-form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #665c73;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.materials-form-grid input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #e9e3ef;
+  background: #fdfcff;
+  border-radius: 11px;
+  padding: 12px 14px;
+  color: #443b51;
+  font: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.materials-form-grid input:focus {
+  border-color: #a78bd8;
+  box-shadow: 0 0 0 3px rgba(167, 139, 216, 0.12);
+}
+
+.materials-form-grid input::placeholder {
+  color: #b6afbf;
+}
+
+.materials-upload-button {
+  border: 0;
+  border-radius: 11px;
+  background: #9276d8;
+  color: #fff;
+  padding: 13px 20px;
+  margin-top: 17px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.materials-upload-button:hover {
+  background: #7f62c5;
+  transform: translateY(-1px);
+}
+
+.materials-upload-button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+  transform: none;
+}
+
+.materials-message {
+  margin: 14px 0 0;
+  font-size: 13px;
+}
+
+.materials-message.error {
+  color: #c05270;
+}
+
+.materials-message.success {
+  color: #438b6a;
+}
+
+.materials-library {
+  margin-top: 38px;
+}
+
+.materials-library-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.materials-library-heading h2 {
+  font-size: 25px;
+}
+
+.materials-search {
+  width: min(280px, 100%);
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid #ebe5f1;
+  border-radius: 12px;
+  padding: 0 12px;
+  background: #fff;
+  color: #9b8caf;
+}
+
+.materials-search > span {
+  font-size: 23px;
+}
+
+.materials-search input {
+  min-width: 0;
+  width: 100%;
+  border: 0;
+  outline: none;
+  padding: 11px 0;
+  background: transparent;
+  color: #51465f;
+  font-size: 12px;
+}
+
+.materials-empty {
+  background: #fff;
+  border: 1px solid #eee8f5;
+  border-radius: 19px;
+  padding: 45px 20px;
+  text-align: center;
+}
+
+.materials-empty > span {
+  font-size: 35px;
+}
+
+.materials-empty h3 {
+  color: #574c66;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  margin: 13px 0 7px;
+}
+
+.materials-empty p {
+  color: #9b93a5;
+  font-size: 13px;
+  margin: 0;
+}
+
+.materials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.material-card {
+  min-width: 0;
+  padding: 19px;
+  background: #fff;
+  border: 1px solid #eee8f5;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(83, 61, 115, 0.035);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.material-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(83, 61, 115, 0.09);
+}
+
+.material-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 17px;
+}
+
+.material-pdf-icon {
+  display: grid;
+  place-items: center;
+  width: 43px;
+  height: 48px;
+  border-radius: 11px;
+  background: #fcecf3;
+  color: #c16d91;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+}
+
+.material-delete {
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 9px;
+  background: #faf7fb;
+  color: #a59aaa;
+  font-size: 21px;
+  cursor: pointer;
+}
+
+.material-delete:hover {
+  background: #fcecf3;
+  color: #bd6687;
+}
+
+.material-card h3 {
+  color: #51465f;
+  font-size: 15px;
+  margin: 0 0 6px;
+  overflow-wrap: anywhere;
+}
+
+.material-subject {
+  color: #9a8eaa;
+  font-size: 12px;
+  margin: 0;
+}
+
+.material-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  border-top: 1px solid #f1edf4;
+  margin-top: 18px;
+  padding-top: 13px;
+  color: #aaa2b1;
+  font-size: 10px;
+}
+
+.material-open-button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 0;
+  border-radius: 10px;
+  background: #f1ebfb;
+  color: #795eae;
+  padding: 11px 13px;
+  margin-top: 15px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.material-open-button:hover {
+  background: #e8def8;
+}
+
+.material-open-button span {
+  font-size: 16px;
+}
+
+@media (max-width: 900px) {
+  .materials-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .materials-heading,
+  .materials-library-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .materials-count {
+    align-self: flex-start;
+  }
+
+  .materials-upload-card {
+    padding: 17px;
+  }
+
+  .materials-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .materials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .materials-search {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+/* App-wide theme integration */
+.app {
+  --materials-text: var(--theme-text, #393247);
+  --materials-muted: var(--theme-muted, #9891a2);
+  --materials-card: var(--theme-card, #ffffff);
+  --materials-border: var(--theme-border, #eee8f5);
+  --materials-accent: var(--theme-accent, #9276d8);
+  --materials-soft: var(--theme-soft, #f1ebfb);
+}
+
+.app .materials-page {
+  color: var(--materials-text);
+}
+
+.app .materials-heading h1,
+.app .materials-library-heading h2,
+.app .materials-upload-intro h2 {
+  color: var(--materials-text);
+}
+
+.app .materials-upload-card,
+.app .materials-empty,
+.app .material-card {
+  background: var(--materials-card);
+  border-color: var(--materials-border);
+}
+
+.app .materials-count,
+.app .material-open-button {
+  background: var(--materials-soft);
+  border-color: var(--materials-border);
+  color: var(--materials-accent);
+}
+
+.app .materials-count strong,
+.app .materials-upload-icon,
+.app .materials-file-icon,
+.app .materials-upload-button {
+  color: var(--materials-accent);
+}
+
+.app .materials-upload-button {
+  background: var(--materials-accent);
+  color: #fff;
+}
+
+.app .materials-upload-button:hover {
+  filter: brightness(.92);
+  background: var(--materials-accent);
+}
+
+.app .materials-search {
+  background: var(--materials-card);
+  border-color: var(--materials-border);
+}
+
+.app .materials-search input,
+.app .material-card h3,
+.app .materials-empty h3 {
+  color: var(--materials-text);
+}
+
+.app .materials-form-grid input {
+  background: var(--materials-card);
+  border-color: var(--materials-border);
+  color: var(--materials-text);
+}
+
+.app .materials-dropzone {
+  background: var(--theme-soft, #faf7ff);
+  border-color: var(--materials-accent);
+}
+
+.app .material-meta {
+  border-color: var(--materials-border);
+}
+
+.app .material-open-button:hover {
+  filter: brightness(.96);
+}
+
+/* ========================================
+   LIBRIA AI – POVEZIVANJE SA TEMAMA
+   MOJI MATERIJALI
+======================================== */
+
+.app[data-theme] .materials-page {
+  color: var(--theme-text);
+}
+
+.app[data-theme] .materials-heading h1,
+.app[data-theme] .materials-library-heading h2,
+.app[data-theme] .materials-upload-intro h2,
+.app[data-theme] .materials-empty h3,
+.app[data-theme] .material-card h3 {
+  color: var(--theme-text);
+}
+
+.app[data-theme] .materials-heading > div:first-child > p,
+.app[data-theme] .materials-upload-intro p,
+.app[data-theme] .materials-count small,
+.app[data-theme] .materials-dropzone > span,
+.app[data-theme] .material-subject,
+.app[data-theme] .material-meta {
+  color: var(--theme-muted);
+}
+
+.app[data-theme] .materials-eyebrow,
+.app[data-theme] .materials-heading h1 span {
+  color: var(--theme-accent);
+}
+
+.app[data-theme] .materials-count,
+.app[data-theme] .materials-upload-icon,
+.app[data-theme] .materials-file-icon {
+  background: var(--theme-soft);
+  border-color: var(--theme-border);
+  color: var(--theme-accent);
+}
+
+.app[data-theme] .materials-count strong {
+  color: var(--theme-accent);
+}
+
+.app[data-theme] .materials-upload-card,
+.app[data-theme] .materials-empty,
+.app[data-theme] .material-card {
+  background: var(--theme-card);
+  border-color: var(--theme-border);
+  box-shadow: var(--theme-shadow);
+}
+
+.app[data-theme] .materials-dropzone {
+  background: var(--theme-soft);
+  border-color: var(--theme-accent);
+}
+
+.app[data-theme] .materials-dropzone:hover,
+.app[data-theme] .materials-dropzone.has-file {
+  background: var(--theme-card);
+  border-color: var(--theme-accent-hover);
+}
+
+.app[data-theme] .materials-dropzone strong {
+  color: var(--theme-text);
+}
+
+.app[data-theme] .materials-form-grid label {
+  color: var(--theme-text);
+}
+
+.app[data-theme] .materials-form-grid input {
+  background: var(--theme-soft);
+  border-color: var(--theme-border);
+  color: var(--theme-text);
+}
+
+.app[data-theme] .materials-form-grid input::placeholder {
+  color: var(--theme-muted);
+}
+
+.app[data-theme] .materials-form-grid input:focus {
+  border-color: var(--theme-accent);
+}
+
+.app[data-theme] .materials-upload-button {
+  background: var(--theme-accent);
+  color: #fff;
+}
+
+.app[data-theme] .materials-upload-button:hover {
+  background: var(--theme-accent-hover);
+}
+
+.app[data-theme] .materials-search {
+  background: var(--theme-card);
+  border-color: var(--theme-border);
+  color: var(--theme-muted);
+}
+
+.app[data-theme] .materials-search input {
+  color: var(--theme-text);
+}
+
+.app[data-theme] .materials-search input::placeholder {
+  color: var(--theme-muted);
+}
+
+.app[data-theme] .material-delete {
+  background: var(--theme-soft);
+  color: var(--theme-muted);
+}
+
+.app[data-theme] .material-delete:hover {
+  background: #6b3545;
+  color: #fff;
+}
+
+.app[data-theme] .material-pdf-icon {
+  background: var(--theme-soft);
+  color: var(--theme-accent);
+}
+
+.app[data-theme] .material-meta {
+  border-color: var(--theme-border);
+}
+
+.app[data-theme] .material-open-button {
+  background: var(--theme-soft);
+  color: var(--theme-accent);
+}
+
+.app[data-theme] .material-open-button:hover {
+  background: var(--theme-accent);
+  color: #fff;
+}
+
+.app[data-theme] .materials-message.error {
+  color: #e58b9b;
+}
+
+.app[data-theme] .materials-message.success {
+  color: #78bd96;
+}
+
+/* DODATNO USKLAĐIVANJE MATERIJALA SA TEMAMA */
+
+.app[data-theme] .materials-dropzone {
+  background: var(--theme-soft);
+  color: var(--theme-text);
+}
+
+.app[data-theme] .materials-dropzone:hover,
+.app[data-theme] .materials-dropzone.has-file {
+  background: var(--theme-card);
+}
+
+.app[data-theme] .materials-upload-card,
+.app[data-theme] .materials-empty,
+.app[data-theme] .material-card,
+.app[data-theme] .materials-search {
+  background: var(--theme-card);
+}
+
+.app[data-theme] .materials-form-grid input {
+  background: var(--theme-soft);
+}
+
+.app[data-theme] .materials-search input {
+  background: transparent;
+}
+
+.app[data-theme] .material-delete {
+  background: var(--theme-soft);
+  color: var(--theme-text);
+}
+
+/* LIBRIA AI - FINAL THEME FIX: MATERIALS */
+
+.app[data-theme] .materials-page {
+  color: var(--text-main);
+}
+
+.app[data-theme] .materials-heading h1,
+.app[data-theme] .materials-library-heading h2,
+.app[data-theme] .materials-upload-intro h2,
+.app[data-theme] .materials-dropzone strong,
+.app[data-theme] .materials-empty h3,
+.app[data-theme] .material-card h3 {
+  color: var(--text-main);
+}
+
+.app[data-theme] .materials-heading > div:first-child > p,
+.app[data-theme] .materials-upload-intro p,
+.app[data-theme] .materials-count small,
+.app[data-theme] .materials-dropzone > span,
+.app[data-theme] .material-subject,
+.app[data-theme] .material-meta {
+  color: var(--text-muted);
+}
+
+.app[data-theme] .materials-eyebrow,
+.app[data-theme] .materials-heading h1 span {
+  color: var(--accent);
+}
+
+.app[data-theme] .materials-upload-card,
+.app[data-theme] .materials-empty,
+.app[data-theme] .material-card,
+.app[data-theme] .materials-search {
+  background: var(--surface);
+  color: var(--text-main);
+  border-color: var(--border-color);
+  box-shadow: 0 5px 20px var(--shadow-color);
+}
+
+.app[data-theme] .materials-count,
+.app[data-theme] .materials-upload-icon,
+.app[data-theme] .materials-file-icon,
+.app[data-theme] .material-open-button {
+  background: var(--surface-soft);
+  border-color: var(--border-color);
+  color: var(--accent);
+}
+
+.app[data-theme] .materials-count strong {
+  color: var(--accent);
+}
+
+.app[data-theme] .materials-dropzone {
+  background: var(--surface-soft);
+  border-color: var(--accent);
+  color: var(--text-main);
+}
+
+.app[data-theme] .materials-dropzone:hover,
+.app[data-theme] .materials-dropzone.has-file {
+  background: var(--surface);
+  border-color: var(--accent);
+}
+
+.app[data-theme] .materials-form-grid label {
+  color: var(--text-main);
+}
+
+.app[data-theme] .materials-form-grid input {
+  background: var(--input-bg);
+  color: var(--text-main);
+  border-color: var(--border-color);
+}
+
+.app[data-theme] .materials-form-grid input::placeholder,
+.app[data-theme] .materials-search input::placeholder {
+  color: var(--text-muted);
+}
+
+.app[data-theme] .materials-search input {
+  background: transparent;
+  color: var(--text-main);
+}
+
+.app[data-theme] .materials-upload-button {
+  background: var(--accent);
+  color: #fff;
+}
+
+.app[data-theme] .materials-upload-button:hover {
+  background: var(--accent);
+  filter: brightness(1.1);
+}
+
+.app[data-theme] .material-pdf-icon {
+  background: var(--surface-soft);
+  color: var(--accent);
+}
+
+.app[data-theme] .material-delete {
+  background: var(--surface-soft);
+  color: var(--text-muted);
+}
+
+.app[data-theme] .material-delete:hover {
+  background: var(--accent-soft);
+  color: var(--text-main);
+}
+
+.app[data-theme] .material-meta {
+  border-color: var(--border-color);
+}
+
+.app[data-theme] .material-open-button:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+.app[data-theme] .materials-message.error {
+  color: #e58b9b;
+}
+
+.app[data-theme] .materials-message.success {
+  color: #78bd96;
+}
+
+
+/* FIX: UPLOAD DATOTEKE U SVIM TEMAMA */
+
+.app[data-theme] .materials-dropzone {
+  background: var(--surface-soft) !important;
+  border-color: var(--accent) !important;
+  color: var(--text-main) !important;
+}
+
+.app[data-theme] .materials-dropzone strong {
+  color: var(--text-main) !important;
+}
+
+.app[data-theme] .materials-dropzone > span {
+  color: var(--text-muted) !important;
+}
+
+.app[data-theme] .materials-dropzone:hover,
+.app[data-theme] .materials-dropzone.has-file {
+  background: var(--surface) !important;
+  border-color: var(--accent) !important;
+}
+
+.app[data-theme] .materials-dropzone input[type="file"] {
+  background: var(--surface-soft);
+  color: var(--text-main);
+}
+
+.app[data-theme] .materials-dropzone input[type="file"]::file-selector-button {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
